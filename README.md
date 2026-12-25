@@ -1,4 +1,4 @@
-# Prathvidhara-demo
+cd# Prathvidhara-demo
 This is my first Git repository
 <br>
-Author-Human
+Author-Human is me
